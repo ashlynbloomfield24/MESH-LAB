@@ -1,0 +1,58 @@
+/* MESH LAB additions on top of the shared DISC LAB design tokens (global.css) */
+.sim-grid > * { min-width: 0; }
+.viz-card .viz-svg { max-width: 640px; margin: 0 auto; }
+.compare-viz .viz-svg { max-width: none; }
+.switch-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: var(--tap); }
+.heat-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--text-2); margin-top: 6px; }
+.heat-bar { flex: none; width: 160px; height: 10px; border-radius: 999px; background: linear-gradient(90deg, #d6e4f5, #4a90d9, #08306b); }
+.graph-values { display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+.readouts { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.brand-mark { border-radius: 7px; }
+/* keep the blue/teal condition dots visible on the blue active button */
+.cond-btn.active .cond-dot { box-shadow: 0 0 0 2px #fff; }
+.cond-btn { white-space: nowrap; }
+/* SVG labels: the drawing is scaled down on narrow screens, so enlarge its text there */
+.viz-svg .viz-mini { font-size: 13px; }
+.viz-svg .viz-cond-label { font-size: 22px; }
+@media (max-width: 760px) {
+  .viz-svg .viz-mini { font-size: 22px; }
+  .viz-svg .viz-cond-label { font-size: 32px; }
+}
+
+/* ---------- Learn ---------- */
+.learn-page { max-width: 1100px; }
+.lesson-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.lesson-card {
+  position: relative; text-align: left; border: 0; padding: 22px; cursor: pointer; display: flex; flex-direction: column; gap: 8px;
+  transition: box-shadow 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.lesson-card:hover { box-shadow: var(--shadow-lift); transform: translateY(-2px); }
+.lesson-card h2 { font-size: 19px; }
+.lesson-card p { margin: 0; color: var(--text-2); font-size: 14px; flex: 1; }
+.lesson-num { position: absolute; top: 18px; right: 20px; width: 30px; height: 30px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.lesson-icon { font-size: 28px; }
+.lesson-go { color: var(--accent); font-weight: 600; font-size: 14px; }
+.lesson { padding: 30px 36px; margin-top: 8px; line-height: 1.6; }
+.lesson h1 { font-size: 30px; letter-spacing: -0.02em; margin: 4px 0 8px; }
+.lesson p { font-size: 16px; color: var(--text); }
+.lesson h3 { font-size: 17px; margin-top: 22px; }
+.lesson-kicker { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; }
+.lesson-lead { font-size: 18px !important; color: var(--text-2) !important; }
+.lesson-figure { margin: 18px auto; max-width: 440px; background: var(--bg); border-radius: var(--radius); padding: 10px; }
+.lesson-figure figcaption { font-size: 13px; color: var(--text-2); text-align: center; padding: 4px 8px 2px; }
+.callout { display: flex; flex-direction: column; gap: 4px; background: var(--accent-soft); color: #0b4f9c; border-radius: var(--radius); padding: 14px 18px; margin: 18px 0; font-size: 15px; }
+.takeaways { padding-left: 20px; margin: 8px 0 18px; }
+.takeaways li { margin-bottom: 4px; }
+.try-btn { text-decoration: none; min-height: 44px; }
+.lesson-src { font-size: 12.5px !important; color: var(--text-3) !important; margin-top: 18px; }
+.lesson-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.lesson-nav .btn { max-width: 100%; white-space: normal; text-align: left; }
+.author-card h3 { font-size: 17px; }
+@media (max-width: 900px) { .refs-layout .author-card { order: -1; } }
+
+@media (max-width: 640px) {
+  .lesson { padding: 20px 16px; }
+  .lesson h1 { font-size: 25px; }
+  .graph-value { font-size: 20px; }
+  .heat-bar { width: 100px; }
+}
